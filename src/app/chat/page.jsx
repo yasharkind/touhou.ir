@@ -732,7 +732,7 @@ export default function ChatPage() {
         )}
         <div
           onPaste={handlePaste}
-          className={`flex overflow-y-hidden overflow-x-hidden flex-col h-dvh scheme-${themes[theme]} scheme-chatpage`}
+          className={`flex overflow-y-hidden overflow-x-hidden flex-col h-dvh scheme-${themes[theme]}`}
           onKeyUp={(k) => {
             if (k.key == "Shift") {
               shift = false;
