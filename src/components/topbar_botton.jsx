@@ -83,7 +83,7 @@ export default forwardRef( function TopBarButton({url, name}, ref) {
       className="h-full text-[10px] lg:text-lg w-full items-center justify-center flex flex-row-reverse p-2 rounded-lg"
 	  ref={ref}
     >
-      <button className="hover:cursor-pointer text-4 align-middle text-shadow-black text-shadow-lg  hover:scale-140 transition">
+      <button className="hover:cursor-pointer text-1 align-middle text-shadow-black text-shadow-lg  hover:scale-140 transition">
         {name}
       </button>
     </Link>

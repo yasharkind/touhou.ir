@@ -37,11 +37,11 @@ export default function ImageSlider({images, className}) {
 	return (
 		<>
 			<div className={`w-full lg:h-[60vh] h-[30vh] overflow-hidden flex ${className} relative`}>
-				<button className="shadow-xl/60 border-[2px] border-7 hover:scale-105 transition-transform shadow-2 hover:cursor-pointer sm:w-16 w-12.5 absolute h-20 bg-2  rounded-4xl ml-2 text-2 z-50 top-1/2 -translate-y-1/2 left-0" onClick={() => handleManualNavigation("prev")}>
-					<img src="/slider/left.svg" className="scale-50" />
+				<button className="shadow-xl/60 border-[2px] border-7 hover:scale-105 transition-transform shadow-2 hover:cursor-pointer sm:w-16 w-12.5 absolute lg:h-20 bg-2  rounded-4xl ml-2 text-2 z-50 top-1/2 -translate-y-1/2 left-0" onClick={() => handleManualNavigation("prev")}>
+					<img src="/slider/left.svg" className="lg:scale-50 scale-40" />
 				</button>
-				<button className="shadow-xl/60 border-[2px] border-7 hover:scale-105 transition-transform shadow-2 hover:cursor-pointer sm:w-16 w-12.5 absolute h-20 bg-2  rounded-4xl mr-2 text-2 z-50 top-1/2 -translate-y-1/2 right-0" onClick={() => handleManualNavigation("next")}>
-					<img src="/slider/right.svg" className="scale-50" />
+				<button className="shadow-xl/60 border-[2px] border-7 hover:scale-105 transition-transform shadow-2 hover:cursor-pointer sm:w-16 w-12.5 absolute lg:h-20 bg-2  rounded-4xl mr-2 text-2 z-50 top-1/2 -translate-y-1/2 right-0" onClick={() => handleManualNavigation("next")}>
+					<img src="/slider/right.svg" className="lg:scale-50 scale-40" />
 				</button>
 				{_images?.map(img => (
 					<img onClick={() => {window.open(img.replace("cropped_", ""),"_blank")}} src={`${img}`} key={img} className='object-cover shrink-0 relative h-full w-full transition ease-in-out' style={{ translate: `${image * -100}%` }} />

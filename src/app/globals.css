@@ -11,19 +11,19 @@
 }
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #773355;
+  --foreground: #402040;
 }
 
 .scheme-home {
-  --discord-embed-shadow: #290431;
+  --discord-embed-shadow: #f83677;
   --background-color-start: #ee85b5;
-  --background-color-end: #441151;
+  --background-color-end: #a41151;
   --content-bg-color: #eeeeee;
   --topbar-color: #ee85b5;
-  --topbar-border-color: #883677;
+  --topbar-border-color: #9f3677;
   --logo-color: #441151;
-  --link-color: #6464b4;
+  --link-color: #44044a;
 }
 
 .scheme-marisa {
@@ -125,7 +125,7 @@
 }
 
 .scheme-characters {
-  --discord-embed-shadow: #8c2155;
+  --discord-embed-shadow: #aed;
   --topbar-color: #aed4e6;
   --background-color-start: #aed4e6;
   --background-color-end: #741e38;
@@ -218,9 +218,9 @@
     --content-bg-color: #444;
     --content-text-color: #eee;
     --background-color-start: #441151;
-    --background-color-end: #ee85b5;
-    --topbar-border-color: #441151;
-    --topbar-color: #441151;
+    --background-color-end: #33132f;
+    --topbar-border-color: #22132f;
+    --topbar-color: #22132f;
     --logo-color: #d5b2e0;
     --link-color: #6464b4;
   }
@@ -324,9 +324,9 @@
   }
 
   .scheme-characters {
-    --discord-embed-shadow: #aed4e6;
-    --topbar-color: #741e38;
-    --background-color-start: #741e38;
+    --discord-embed-shadow: #000000;
+    --topbar-color: #641e28;
+    --background-color-start: #871e4f;
     --background-color-end: #aed4e6;
     --content-bg-color: #af7595;
     --topbar-border-color: #5c1a1b;
@@ -436,8 +436,8 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: #223344;
+    --foreground: #a0a0a0;
   }
 }
 
