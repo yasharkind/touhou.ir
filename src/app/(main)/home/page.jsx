@@ -57,30 +57,12 @@ export default function Home() {
     <>
       <div className="scheme-home">
         <Wip />
-	  {/*<div className="absolute z-2 right-0">
-          <AnimateEnter>
-            <div
-              className="bg-6 text-2 p-4 m-4 border-[4px] rounded-xl shadow-2xl"
-              dir="rtl"
-              style={{ background: "#12345699" }}
-            >
-              <span className="text-1">آخرین آپدیت ها</span>
-              {recentChanges.map((url, i) => {
-                return (
-                  <a key={i} className="dejavu block text-[16px]" href={url}>
-                    {url}
-                  </a>
-                );
-              })}
-            </div>
-          </AnimateEnter>
-        </div>*/}
         <ImageSlider images={images} />
         <div className="bg-linear-to-t from-3 to-transparent h-50 w-full absolute -mt-50 z-2" />
         <div className="bg-linear-to-b from-3 to-4 h-fit w-full flex flex-col justify-center items-center pt-16">
           <div className="shadow-4 shadow-[0px_0px_100px] bg-6 items-center justify-items-center flex md:flex-row-reverse md:items-end flex-col w-9/10 rounded-2xl  mb-8">
-            <div className="grid self-center w-4/5 lg:w-3/5 mr-8" dir="rtl">
-              <h1 className="text-[40px]">{locale.mainpagetitle}</h1>
+            <div className="grid self-center w-4/5 lg:w-3/5 lg:mr-8" dir="rtl">
+              <h1 className="text-2xl lg:text-[40px]">{locale.mainpagetitle}</h1>
               <h4 className="lg:text-2xl sm:mt-4 sm:mb-4 mt-4 mb-2">
                 {locale.introductiontitle}
               </h4>
