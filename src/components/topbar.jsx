@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import TopBarButton from "./topbar_botton";
-import { useLayoutEffect, useRef, useState } from "react";
+import { useEffect, useLayoutEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
 import { usePathname } from "next/navigation";
 
@@ -32,8 +32,40 @@ const links = [
   },
 ];
 
+function useWindowSize() {
+  // Initialize state with undefined width/height so server and client renders match
+  // Learn more here: https://joshwcomeau.com/react/the-perils-of-rehydration/
+  const [windowSize, setWindowSize] = useState({
+    width: undefined,
+    height: undefined,
+  });
+
+  useEffect(() => {
+    // only execute all the code below in client side
+    // Handler to call on window resize
+    function handleResize() {
+      // Set window width/height to state
+      setWindowSize({
+        width: window.innerWidth,
+        height: window.innerHeight,
+      });
+    }
+    
+    // Add event listener
+    window.addEventListener("resize", handleResize);
+     
+    // Call handler right away so state gets updated with initial window size
+    handleResize();
+    
+    // Remove event listener on cleanup
+    return () => window.removeEventListener("resize", handleResize);
+  }, []); // Empty array ensures that effect is only run on mount
+  return windowSize;
+}
+
 export default function TopBar({}) {
   const pathname = usePathname();
+    const canvas = useWindowSize();
   const buttonRefs = useRef({});
   const [selector, setSelector] = useState({
     left: 0,
@@ -53,7 +85,7 @@ export default function TopBar({}) {
       width: button.offsetWidth,
       height: button.offsetHeight,
     });
-  }, [pathname]);
+  }, [pathname, canvas]);
   return (
     <>
       <div
