@@ -55,7 +55,7 @@ export default function Footer() {
           </div>
           <div className="flex flex-row-reverse justify-center">
             <div className="m-4">
-              <div className="koodak text-wrap text-1 text-center text-[24px] dejavu">
+              <div className="koodak text-wrap text-1 text-center text-sm md:text-[24px] dejavu">
                 discord.gg/k4KKB24aE8
               </div>
               <div className="flex flex-col">

@@ -15,7 +15,33 @@
   --foreground: #402040;
 }
 
+button:hover {
+    cursor: pointer;
+}
+
 .scheme-home {
+  --discord-embed-shadow: #f83677;
+  --background-color-start: #ee85b5;
+  --background-color-end: #a41151;
+  --content-bg-color: #eeeeee;
+  --topbar-color: #ee85b5;
+  --topbar-border-color: #9f3677;
+  --logo-color: #441151;
+  --link-color: #44044a;
+}
+
+.scheme-login {
+  --discord-embed-shadow: #f83677;
+  --background-color-start: #ee85b5;
+  --background-color-end: #a41151;
+  --content-bg-color: #eeeeee;
+  --topbar-color: #ee85b5;
+  --topbar-border-color: #9f3677;
+  --logo-color: #441151;
+  --link-color: #44044a;
+}
+
+.scheme-signup {
   --discord-embed-shadow: #f83677;
   --background-color-start: #ee85b5;
   --background-color-end: #a41151;
@@ -202,18 +228,40 @@
 }
 
 .scheme-chatpage {
-  --discord-embed-shadow: #aCa1c5;
-  --topbar-color: #AED4E6;
-  --background-color-start: #AED4E6;
-  --background-color-end: #741E38;
-  --content-bg-color: #AF7595;
-  --topbar-border-color: #AFA5BE;
-  --logo-color: #5C1A1B;
+  --discord-embed-shadow: #aca1c5;
+  --topbar-color: #aed4e6;
+  --background-color-start: #aed4e6;
+  --background-color-end: #741e38;
+  --content-bg-color: #af7595;
+  --topbar-border-color: #afa5be;
+  --logo-color: #5c1a1b;
   --link-color: #6464b4;
 }
 
 @media (prefers-color-scheme: dark) {
   .scheme-home {
+    --discord-embed-shadow: #d5b2e0;
+    --content-bg-color: #444;
+    --content-text-color: #eee;
+    --background-color-start: #441151;
+    --background-color-end: #33132f;
+    --topbar-border-color: #22132f;
+    --topbar-color: #22132f;
+    --logo-color: #d5b2e0;
+    --link-color: #6464b4;
+  }
+  .scheme-login {
+    --discord-embed-shadow: #d5b2e0;
+    --content-bg-color: #444;
+    --content-text-color: #eee;
+    --background-color-start: #441151;
+    --background-color-end: #33132f;
+    --topbar-border-color: #22132f;
+    --topbar-color: #22132f;
+    --logo-color: #d5b2e0;
+    --link-color: #6464b4;
+  }
+  .scheme-signup {
     --discord-embed-shadow: #d5b2e0;
     --content-bg-color: #444;
     --content-text-color: #eee;
@@ -448,8 +496,8 @@ body {
 }
 
 .hilighted {
-	background-color: rgb(150,150,20);
-	transition: background-color .3s ease;
+  background-color: rgb(150, 150, 20);
+  transition: background-color 0.3s ease;
 }
 
 .chat-message-markdown {
@@ -466,22 +514,22 @@ body {
 }
 .chat-message-markdown th,
 .chat-message-markdown td {
-	text-align: inherit;
-	white-space: normal;
-	word-wrap: break-word;
-	word-break: break-word;
-	overflow-wrap: break-word;
-    padding: 4px;
+  text-align: inherit;
+  white-space: normal;
+  word-wrap: break-word;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  padding: 4px;
 }
 .chat-message-markdown table tbody tr {
-	border-top: thin solid #ffffff55;
+  border-top: thin solid #ffffff55;
 }
 .chat-message-markdown table thead tr {
-	border-bottom: thin solid #ffffff88;
+  border-bottom: thin solid #ffffff88;
 }
 .chat-message-markdown blockquote {
-    background: #ffffff10;
-    border-left: thick solid var(--background-color-start);
-    padding: 4px 8px;
-    /*border-radius: 6px 0;*/
+  background: #ffffff10;
+  border-left: thick solid var(--background-color-start);
+  padding: 4px 8px;
+  /*border-radius: 6px 0;*/
 }
