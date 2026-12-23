@@ -58,7 +58,7 @@ export default function Home() {
       <div className="scheme-home">
         <Wip />
         <ImageSlider images={images} />
-        <div className="bg-linear-to-t from-3 to-transparent h-50 w-full absolute -mt-50 z-2" />
+        <div className="bg-linear-to-t from-background to-transparent h-50 w-full absolute -mt-50 z-2" />
         <div className="bg-background h-fit w-full flex flex-col justify-center items-center pt-16">
           <div className="shadow-4 shadow-[0px_0px_100px] bg-6 items-center justify-items-center flex lg:flex-row-reverse lg:items-end flex-col w-9/10 rounded-2xl  mb-8">
             <div className="grid self-center w-4/5 lg:w-3/5 lg:mr-8" dir="rtl">
